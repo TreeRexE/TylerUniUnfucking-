@@ -1,1 +1,14 @@
-# TylerUniUnfucking-
+# TylerUniUnfucking
+
+## MACHINE DYNAMICS
+WATCH LECTURE FOUR
+DO QUIZES DUE MONDAY 23rd
+STUDY
+Lecture / Workshop / Tutorial 1 (Kinematics) and Lecture / Workshop / Tutorial 2 (2D Motion & Coordinate Systems).
+FOR TEST ON MONDAY 17th
+## ELECTIRCAL
+LEARN FIRST ORDER CIRCUITS, DO QUESTIONS
+## DIGIDESIGN
+
+## MICROCONTROLLER
+ASSESMENT 1 LOOK AT AND ATTEMPT
